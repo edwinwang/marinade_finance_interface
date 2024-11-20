@@ -7,7 +7,7 @@ To (re)generate, run in current directory:
 ```sh
 solores \
     -o ../ \
-    --solana-program-vers "^1" \
+    --solana-program-vers ">=1" \
     --borsh-vers ">=0.9" \
     --thiserror-vers "^1" \
     --num-derive-vers ">=0.1" \
